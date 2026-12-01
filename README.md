@@ -7,12 +7,17 @@ software deliverables and are not included.
 
 ## Project files
 
-- `Untitled2.ipynb` downloads a strong-motion waveform from IRIS, creates a
-  proxy accelerometer dataset, adds **synthetic** rainfall and soil-moisture
-  values, generates heuristic risk labels, trains a tabular Q-learning model,
-  and prints evaluation metrics.
-- `blink.py` reads rainfall and soil sensor values through an ADS1115 and
-  motion through an MPU6050, then sends risk and status values to Blynk.
+- [`Untitled2.ipynb`](./Untitled2.ipynb) downloads a strong-motion waveform
+  from IRIS, creates a proxy accelerometer dataset, adds **synthetic** rainfall
+  and soil-moisture values, generates heuristic risk labels, trains a tabular
+  Q-learning model, and prints evaluation metrics.
+- [`blink.py`](./blink.py) reads rainfall and soil sensor values through an
+  ADS1115 and motion through an MPU6050, then sends risk and status values to
+  Blynk.
+- [Project report](./docs/Project_Report.pdf) and
+  [presentation](./docs/Project_Presentation.pptx).
+
+The notebook is also available in [Google Colab](https://colab.research.google.com/drive/1U08VQaKfJAR9sudwsgRRbY0KZ5ABmdvf).
 
 ## Important: prototype and runtime limitations
 
@@ -28,6 +33,12 @@ software deliverables and are not included.
 - The notebook downloads data from IRIS and creates its CSV intermediates when
   run in order. It requires network access and the packages listed in its
   install cells.
+- Running the notebook creates `mpu6050_proxy_dataset.csv`,
+  `rl_landslide_dataset.csv`, and `q_table_landslide.pkl`; these generated
+  files are not included in this repository. Its final Drive-mount cell is
+  Colab-specific.
+- The notebook contains saved output from a previous Colab run. Rerun its cells
+  to regenerate outputs after changing the source.
 - This is an academic prototype, not a validated or safety-critical landslide
   warning system. Do not use its outputs for evacuation or other real-world
   safety decisions.
