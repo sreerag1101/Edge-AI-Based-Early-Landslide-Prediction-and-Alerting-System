@@ -14,8 +14,12 @@ software deliverables and are not included.
 - [`blink.py`](./blink.py) reads rainfall and soil sensor values through an
   ADS1115 and motion through an MPU6050, then sends risk and status values to
   Blynk.
-- [Project report](./docs/Project_Report.pdf) and
-  [presentation](./docs/Project_Presentation.pptx).
+- [Project report](./docs/Project_Report.pdf), [original presentation](./docs/Project_Presentation.pptx),
+  and [final presentation](./docs/Final_Presentation.pptx).
+- [Sensor list](./docs/Sensor_List.xlsx) and
+  [reference bibliography](./docs/References.xlsx).
+
+The referenced research papers are not redistributed in this repository.
 
 The notebook is also available in [Google Colab](https://colab.research.google.com/drive/1U08VQaKfJAR9sudwsgRRbY0KZ5ABmdvf).
 
